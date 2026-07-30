@@ -1,0 +1,15 @@
+# Набори даних (завантажуються з Kaggle окремо)
+*.csv
+
+# Результати прогону
+results.json
+fig/
+tuner/
+
+# Оточення та службові теки
+.venv/
+venv/
+__pycache__/
+*.pyc
+.idea/
+.DS_Store
